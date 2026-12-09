@@ -1,0 +1,12 @@
+{
+  "appId": "com.fawry.followup",
+  "appName": "فوري للتمويل",
+  "webDir": "www",
+  "server": {
+    "url": "https://fawry-calculator.vercel.app/",
+    "androidScheme": "https",
+    "errorPath": "index.html",
+    "allowNavigation": ["fawry-calculator.vercel.app", "*.supabase.co", "cdn.jsdelivr.net", "wa.me", "api.whatsapp.com"]
+  },
+  "plugins": { "LocalNotifications": { "iconColor": "#065f46" } }
+}
